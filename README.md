@@ -6,7 +6,7 @@ Motif Sepeti, örgü ve amigurumi severlerin kendi tasarladıkları benzersiz mo
 
 ## 📺 Proje Tanıtım Videosu & Ekran Görüntüleri
 
-- **Proje Tanıtım Videosu:** [YouTube / Google Drive Video Linki Buraya]
+- **Proje Tanıtım Videosu:** (https://drive.google.com/file/d/1SSSexkLHR2N3m8lpPAcwqI0ShB3pHLF_/view?usp=drive_link)
 
 ### Siteden Kesitler
 
